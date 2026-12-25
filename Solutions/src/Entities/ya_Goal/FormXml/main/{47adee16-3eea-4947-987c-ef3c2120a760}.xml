@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{47adee16-3eea-4947-987c-ef3c2120a760}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{725b96ca-af20-49d7-8140-e51740229815}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{60315134-6cd1-47de-95c6-a081c5ebb506}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{c14f218e-d856-4b3e-84fb-7cc44a711fc2}">
+                        <labels>
+                          <label description="Name" languagecode="1041" />
+                        </labels>
+                        <control id="ya_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{cae811d7-a2cd-57fd-b749-2ec41bd6545e}">
+                        <labels><label description="Category" languagecode="1041" /></labels>
+                        <control id="ya_category" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_category" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{27dde14f-9b3f-538a-aeaf-366cff52dba7}">
+                        <labels><label description="Deadline" languagecode="1041" /></labels>
+                        <control id="ya_deadline" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_deadline" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4183b71c-babb-5406-a628-73e4b5f9849d}">
+                        <labels><label description="Status" languagecode="1041" /></labels>
+                        <control id="ya_status" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_status" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9463e226-dd7d-5f36-8b2f-88e3fb10fa5d}">
+                        <labels><label description="Completed" languagecode="1041" /></labels>
+                        <control id="ya_completed" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_completed" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{55fe6dd9-4935-57c3-96d5-c02c530cc819}">
+                        <labels><label description="Notes" languagecode="1041" /></labels>
+                        <control id="ya_notes" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_notes" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9ecbaa09-d42f-4565-bee4-b5facd6ebd79}">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
